@@ -7,7 +7,6 @@ Application Casio Basic pour calculer l’angle de pliage (angle dièdre) à par
 - **AC**
 - **AD**
 
-L’application calcule aussi les normes des vecteurs AB, AC et AD.
 
 ## Fonctionnalités
 
