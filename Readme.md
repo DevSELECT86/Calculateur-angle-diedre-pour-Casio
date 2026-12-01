@@ -1,6 +1,6 @@
 # Angle dièdre pour calculatrice Casio
 
-
+![Capture d'écran de l'application](<Capture d'écran 2026-12-01 173144.png>)
 
 Application Casio Basic pour calculer l’angle de pliage (angle dièdre) à partir de 3 vecteurs 3D :
 - **AB** (pivot)
