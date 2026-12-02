@@ -25,6 +25,3 @@ Application Casio Basic pour calculer l’angle de pliage (angle dièdre) à par
 - fx-7900GC
 - GRAPH 35+ E
 - émulateur fx-9860GII SD
-
-
-+
