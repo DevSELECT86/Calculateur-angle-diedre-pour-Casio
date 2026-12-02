@@ -28,4 +28,4 @@ Application Casio Basic pour calculer l’angle de pliage (angle dièdre) à par
 
 ## Aide au transfert
 Le logiciel Windows FA-124 en version 2.04 est compatible avec beaucoup de calculatrice Casio.
-On peut transférer PC / Calculatrice via avec un câble USB<-> mini USB pour certaines Casio et par adaptateur maison pour d'autres.
+On peut transférer le .g1m PC / Calculatrice via avec un câble USB<-> mini USB pour certaines Casio et par adaptateur maison pour d'autres.
